@@ -1,8 +1,6 @@
-yfinance==0.2.54
-newsapi-python==0.2.7
-pandas==2.2.2
-requests==2.32.3
-nltk==3.9.1
-scikit-learn==1.5.1
-xgboost==2.1.1
-streamlit==1.40.1
+streamlit
+scikit-learn
+pandas
+numpy
+nltk
+yfinance

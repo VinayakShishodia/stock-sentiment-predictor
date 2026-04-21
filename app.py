@@ -2,6 +2,8 @@ import streamlit as st
 import pandas as pd
 import yfinance as yf
 import pickle
+import nltk
+nltk.download('vader_lexicon', quiet=True)
 from newsapi import NewsApiClient
 from nltk.sentiment.vader import SentimentIntensityAnalyzer
 from datetime import datetime, timedelta

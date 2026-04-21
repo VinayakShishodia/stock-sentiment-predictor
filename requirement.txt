@@ -1,0 +1,7 @@
+yfinance
+newsapi-python
+pandas
+requests
+nltk
+scikit-learn
+xgboost
